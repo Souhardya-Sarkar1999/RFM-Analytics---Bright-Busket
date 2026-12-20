@@ -1,1 +1,2 @@
-Contains two original Online Retail II CSV datasets with 1,067,371 transaction records covering December 2009 to December 2011. Includes invoice details, product information, quantities, transaction dates, unit prices, customer IDs, and country data. Used as the source data for BrightBasket RFM analysis.
+Contains two original Online Retail II CSV datasets with 1,067,371 transaction records covering December 2009 to December 2011. Includes invoice details, 
+product information, quantities, transaction dates, unit prices, customer IDs, and country data. Used as the source data for BrightBasket RFM analysis.
